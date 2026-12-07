@@ -7,6 +7,7 @@ This page records checks of the public release candidate, not another experiment
 | Frozen scene inputs and nested N25/N50/N100 sets | Passed | Three final variants only |
 | Bent cable/no-cable comparison | Passed | Identical maps and target definitions; exactly 18 cable geometries removed |
 | Regenerate all three scenes | Passed, 15/15 files byte-identical | Scene XML, world XML, PGM, YAML and manifest per variant |
+| Clean source checkout installation | Passed, 25 tests | Fresh Python 3.11 container; editable install with declared test dependencies |
 | Detector/classifier checksums | Passed | Frozen strict seed-106 weights staged locally, not committed |
 | Public B acquisition | 1/1 photo and return to start | P001 smoke, not an N25/N50/N100 benchmark; compatible original runtime image |
 | Public fixed-camera acquisition | 25/25 Bent and 25/25 Mixed frames | Bent cable on the compatible original image; Mixed cable on the newly built image |
