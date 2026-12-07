@@ -1,0 +1,185 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+- Class: rviz_common/Tool Properties
+  Name: Tool Properties
+Visualization Manager:
+  Class: ''
+  Displays:
+  - Class: rviz_default_plugins/Map
+    Name: Map
+    Enabled: false
+    Alpha: 0.6
+    Color Scheme: map
+    Topic:
+      Depth: 1
+      Durability Policy: Transient Local
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /map
+    Value: true
+  - Class: rviz_default_plugins/Map
+    Name: Global costmap
+    Enabled: false
+    Alpha: 0.3
+    Color Scheme: costmap
+    Topic:
+      Depth: 1
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /global_costmap/costmap
+    Value: true
+  - Class: rviz_default_plugins/Map
+    Name: Local costmap
+    Enabled: false
+    Alpha: 0.5
+    Color Scheme: costmap
+    Topic:
+      Depth: 1
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /local_costmap/costmap
+    Value: true
+  - Class: rviz_default_plugins/Path
+    Name: Plan
+    Enabled: true
+    Color: 25; 255; 0
+    Line Width: 0.03
+    Line Style: Billboards
+    Topic:
+      Depth: 5
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /plan
+    Value: true
+  - Class: rviz_default_plugins/LaserScan
+    Name: Scan
+    Enabled: false
+    Color Transformer: FlatColor
+    Color: 255; 0; 0
+    Size (m): 0.02
+    Style: Points
+    Topic:
+      Depth: 5
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Best Effort
+      Value: /scan
+    Value: true
+  - Class: rviz_default_plugins/RobotModel
+    Name: Microduck
+    Enabled: true
+    Alpha: 1
+    Description Source: Topic
+    Description Topic:
+      Depth: 5
+      Durability Policy: Transient Local
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /robot_description
+    TF Prefix: ''
+    Visual Enabled: true
+    Collision Enabled: false
+    Value: true
+  - Class: rviz_default_plugins/Image
+    Name: Head camera
+    Enabled: false
+    Normalize Range: true
+    Topic:
+      Depth: 2
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Best Effort
+      Value: /camera/image_raw
+    Value: true
+  - Class: rviz_default_plugins/MarkerArray
+    Name: Scene
+    Enabled: true
+    Namespaces:
+      cables: true
+      microduck: false
+      objects: true
+      scene: true
+    Topic:
+      Depth: 1
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /pre77/visual_cutaway
+    Value: true
+  - Class: rviz_default_plugins/MarkerArray
+    Name: Static scene
+    Enabled: true
+    Namespaces:
+      scene: true
+    Topic:
+      Depth: 1
+      Durability Policy: Transient Local
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /pre77/visual_cutaway_static
+    Value: true
+  - Class: rviz_default_plugins/TF
+    Name: TF
+    Enabled: false
+    Value: false
+  - Class: rviz_default_plugins/MarkerArray
+    Name: Inspection progress
+    Enabled: true
+    Namespaces:
+      target_status: true
+      target_ids: true
+      mission_summary: true
+      route_preview: true
+    Topic:
+      Depth: 1
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /scaled_ufad/mission_status
+    Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: map
+    Frame Rate: 30
+  Name: root
+  Tools:
+  - Class: rviz_default_plugins/MoveCamera
+  - Class: rviz_default_plugins/Select
+  - Class: rviz_default_plugins/SetGoal
+    Topic:
+      Depth: 5
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /goal_pose
+  - Class: rviz_default_plugins/PublishPoint
+    Single click: true
+    Topic:
+      Depth: 5
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /clicked_point
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: Current View
+      Distance: 18.0
+      Focal Point:
+        X: 6.0
+        Y: 3.6
+        Z: 0.15
+      Pitch: 0.75
+      Yaw: 0.75
+      Target Frame: map
+      Value: Orbit (rviz_default_plugins)
+    Saved: null
+Window Geometry:
+  Height: 900
+  Width: 1400

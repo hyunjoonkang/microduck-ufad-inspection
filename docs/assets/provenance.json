@@ -1,0 +1,26 @@
+[
+  {
+    "file": "preview.png",
+    "sha256": "d0ba54ab870b8f88aa09d9eabe211fd710b8a69fe7d871a44f29e2ee0d6c63af",
+    "origin": "Final project authored documentation visual; unmodified copy",
+    "contains_robot_render": true
+  },
+  {
+    "file": "architecture.png",
+    "sha256": "4baa258a828097fe2b8086ee59a4e81671a974e5ddd12a99e83bff815bc1ea24",
+    "origin": "Final project authored documentation visual; unmodified copy",
+    "contains_robot_render": true
+  },
+  {
+    "file": "bent.png",
+    "sha256": "8342d4769171c1c1c8161a396fb55655c2a5ff0b2cfd518c9901a21025227162",
+    "origin": "Final project authored documentation visual; unmodified copy",
+    "contains_robot_render": false
+  },
+  {
+    "file": "mixed.png",
+    "sha256": "359fb8bbd8e5e980418e74d4826b55d5595ba3f9bcd3441705e4d5b9c65c87b5",
+    "origin": "Final project authored documentation visual; unmodified copy",
+    "contains_robot_render": false
+  }
+]

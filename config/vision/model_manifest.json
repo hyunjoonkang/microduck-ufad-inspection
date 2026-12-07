@@ -1,0 +1,47 @@
+{
+  "issue": "PRE-106",
+  "dataset_manifest": "config/vision/dataset_manifest.json",
+  "dataset_manifest_sha256": "f2bfcc03affd4db906b09216192a7452fc92ad99e1fedfd935e7cf42bce3a1cb",
+  "official_initial_checkpoints": {
+    "detector": "yolo26n.pt",
+    "classifier": "yolo26n-cls.pt"
+  },
+  "resume": false,
+  "ultralytics_version": "8.4.215",
+  "torch_version": "2.7.1+cu128",
+  "epochs": 5,
+  "seed": 106,
+  "device": "0",
+  "batch": 8,
+  "project_weights_used": false,
+  "training_view_exposes_test": false,
+  "runtime_image_id": "sha256:134f16e2577c2b8cf8dbcc3ef2a8e81d1025fb48745a1e17134c28fe188dbc21",
+  "cuda_device_name": "NVIDIA GeForce RTX 3090",
+  "extension_code_sha256": {
+    "pipeline.py": "543433a318ffc31280ecfd2ec680e79cf1c645a9e0a24a8de8ee1bff077cc423",
+    "dataset.py": "d3d4f1e250d669ed83198ad9c608f485389045e7b7c309a3dc41bea2a9872b5e",
+    "train.py": "dc2b5dfcdac6ad1ed7decbd04828f1892fb5da144af8ea9d23d58589c06fb16f",
+    "evaluate.py": "75c934115ca1b302d4658e51393f30b2eef7cf7568ba4e348b307edb0897b2a3"
+  },
+  "detector_checkpoint_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+  "detector_checkpoint_path": "yolo26n.pt",
+  "detector_best_sha256": "b419b3e112b520680195fda27a23ae67d153fc3b3f77c340f6cffc6ab418738d",
+  "classifier_checkpoint_sha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+  "classifier_checkpoint_path": "yolo26n-cls.pt",
+  "classifier_best_sha256": "984e9b7c12a68d297ffc1ca5493259bc7d6c053e3049e6e4a8af04fe68167c36",
+  "weights": {
+    "detector": {
+      "path": "models/rgb_seed106/detector.pt",
+      "sha256": "b419b3e112b520680195fda27a23ae67d153fc3b3f77c340f6cffc6ab418738d",
+      "size_bytes": 5429253
+    },
+    "classifier": {
+      "path": "models/rgb_seed106/classifier.pt",
+      "sha256": "984e9b7c12a68d297ffc1ca5493259bc7d6c053e3049e6e4a8af04fe68167c36",
+      "size_bytes": 3185538
+    }
+  },
+  "policy": "config/vision/policy_seed106.json",
+  "policy_sha256": "2c78dad3739ee1c5cfa0288a0704ba4ef60fdbd5ae8e59ccbfe4926847fcb9ea",
+  "asset_status": "release assets required; model bytes are excluded from Git"
+}

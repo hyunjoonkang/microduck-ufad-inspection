@@ -1,0 +1,23 @@
+# Generated local experiments, caches and downloaded assets
+runs/
+output/
+artifacts/
+data/
+models/
+media/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.cache/
+.env
+.env.*
+!.env.example
+*.pt
+*.onnx
+*.mp4
+*.bag
+*.mcap

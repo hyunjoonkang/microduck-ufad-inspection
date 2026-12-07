@@ -1,0 +1,13 @@
+{
+  "detector_confidence": 0.35,
+  "classifier_confidence": 0.95,
+  "min_box_side_px": 12,
+  "edge_margin_px": 2,
+  "center_radius_fraction": 0.35,
+  "ambiguity_gap": 0.08,
+  "crop_margin_fraction": 0.18,
+  "input_size": 224,
+  "min_mean_luma": 14.0,
+  "max_mean_luma": 246.0,
+  "min_edge_variance": 0.0
+}

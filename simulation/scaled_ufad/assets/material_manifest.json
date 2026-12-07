@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "concrete",
+      "path": "simulation/scaled_ufad/assets/textures/concrete.png",
+      "source_url": null,
+      "provenance": "project-generated deterministic noise; no external image",
+      "license": "project-generated",
+      "sha256": "39388c1d22f11b65c6410ebabf6bde3d02e3cb7f2703a7fb8d79193f045b97c6",
+      "width_px": 512,
+      "height_px": 512,
+      "physical_repeat_m": 0.6
+    },
+    {
+      "id": "painted_wall",
+      "path": "simulation/scaled_ufad/assets/textures/painted_wall.png",
+      "source_url": null,
+      "provenance": "project-generated deterministic noise; no external image",
+      "license": "project-generated",
+      "sha256": "b2d6e7a72691a0f1a32e6e684da63b23bf53b789c9d62778baa30f725817ddab",
+      "width_px": 512,
+      "height_px": 512,
+      "physical_repeat_m": 0.6
+    },
+    {
+      "id": "galvanized_metal",
+      "path": "simulation/scaled_ufad/assets/textures/galvanized_metal.png",
+      "source_url": null,
+      "provenance": "project-generated deterministic noise; no external image",
+      "license": "project-generated",
+      "sha256": "924eec1dc7544c98c8371d3ee5fe3e010e531c76ef01339a51008ccf26b18651",
+      "width_px": 512,
+      "height_px": 512,
+      "physical_repeat_m": 0.6
+    },
+    {
+      "id": "panel_underside",
+      "path": "simulation/scaled_ufad/assets/textures/panel_underside.png",
+      "source_url": null,
+      "provenance": "project-generated deterministic noise; no external image",
+      "license": "project-generated",
+      "sha256": "caaa42b4962f952bdf8d10bccf6fabd2aeb370e588f51598dc9e1c3655026ecf",
+      "width_px": 512,
+      "height_px": 512,
+      "physical_repeat_m": 0.6
+    },
+    {
+      "id": "cable_sheath",
+      "path": "simulation/scaled_ufad/assets/textures/cable_sheath.png",
+      "source_url": null,
+      "provenance": "project-generated deterministic noise; no external image",
+      "license": "project-generated",
+      "sha256": "b07b0aaf6147bf91b8107bafdf8825d04fe7cd5829305fd848c79ee33d0d9e3b",
+      "width_px": 512,
+      "height_px": 512,
+      "physical_repeat_m": 0.1
+    },
+    {
+      "id": "sealant",
+      "path": "simulation/scaled_ufad/assets/textures/sealant.png",
+      "source_url": null,
+      "provenance": "project-generated deterministic noise; no external image",
+      "license": "project-generated",
+      "sha256": "a65cf796e06b6b48d8e8f5f75a28b0eec2bb850cdd862c1287acce0e0ba83b19",
+      "width_px": 512,
+      "height_px": 512,
+      "physical_repeat_m": 0.1
+    }
+  ],
+  "mesh": {
+    "path": "simulation/scaled_ufad/assets/meshes/continuous_square_seal.obj",
+    "sha256": "459efe131e9c3fa4b5ca37528ab5c02f6f7eacad5e02f4c7d4ce192c0ba5684f",
+    "provenance": "project-generated extruded seal geometry"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "scene_id": "I100_mixed_05_facilities_01",
+  "source_manifest": "config/irregular_ufad/I100_mixed_05_manifest.json",
+  "status": "scene_prototype_not_final_evaluation",
+  "coordinate_frame": "map",
+  "source_issues": [
+    "PRE-76",
+    "PRE-77"
+  ],
+  "tray_width_m": 0.2,
+  "tray_height_m": 0.16,
+  "tray_bottom_thickness_m": 0.03,
+  "tray_side_thickness_m": 0.02,
+  "box_dimensions_m": [
+    0.24,
+    0.26,
+    0.16
+  ],
+  "cable_count_per_branch": 3,
+  "cable_diameter_m": 0.005,
+  "cable_center_pitch_m": 0.015,
+  "cable_friction": [
+    1.0,
+    0.005,
+    0.0001
+  ],
+  "networks": [
+    {
+      "id": "A",
+      "axis": "x",
+      "sign": 1,
+      "inlet": [
+        -0.3,
+        6.0
+      ],
+      "distribution": [
+        2.4,
+        6.0
+      ],
+      "termination": [
+        4.8,
+        6.0
+      ]
+    },
+    {
+      "id": "B",
+      "axis": "y",
+      "sign": 1,
+      "inlet": [
+        6.6,
+        -0.3
+      ],
+      "distribution": [
+        6.6,
+        2.4
+      ],
+      "termination": [
+        6.6,
+        4.8
+      ]
+    },
+    {
+      "id": "C",
+      "axis": "y",
+      "sign": -1,
+      "inlet": [
+        9.0,
+        15.9
+      ],
+      "distribution": [
+        9.0,
+        13.2
+      ],
+      "termination": [
+        9.0,
+        10.2
+      ]
+    }
+  ],
+  "service_box_dimensions_m": [
+    0.42,
+    0.3,
+    0.18
+  ],
+  "service_boxes_xy": [
+    [
+      2.4,
+      5.4
+    ],
+    [
+      7.8,
+      2.4
+    ],
+    [
+      9.6,
+      12.0
+    ],
+    [
+      18.6,
+      9.6
+    ]
+  ],
+  "diffuser_centers_xy": [
+    [
+      1.2,
+      5.4
+    ],
+    [
+      6.0,
+      1.2
+    ],
+    [
+      9.6,
+      14.4
+    ],
+    [
+      19.2,
+      9.6
+    ]
+  ],
+  "diffuser_slot_count": 4,
+  "diffuser_underside_z_m": 0.399,
+  "conduit_back_from_host_m": -0.075,
+  "conduit_front_from_host_m": 0.15,
+  "notes": [
+    "All dimensions are simulation design choices, not claimed field standards.",
+    "Cables are rigid fixed collision capsules. Crossing is not validated.",
+    "Diffuser slots indicate the panel underside and do not simulate airflow.",
+    "The original 100 target identities, labels and nested request lists are preserved.",
+    "Three short branches leave routes around their interior endpoints; none spans the entire facility."
+  ],
+  "placement_rationale": "West, south and northern extension use separate branches between the six cores. Shorter west run avoids the adjacent core and leaves a bypass at its terminal."
+}

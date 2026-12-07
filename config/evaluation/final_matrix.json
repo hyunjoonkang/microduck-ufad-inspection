@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "scene_ids": {
+    "bent_no_cable": "I100_bent_04_facilities_no_cable_01",
+    "bent_cable": "I100_bent_04_facilities_01",
+    "mixed_cable": "I100_mixed_05_facilities_01"
+  },
+  "inspection_counts": [
+    25,
+    50,
+    100
+  ],
+  "methods": [
+    "A0",
+    "A1",
+    "A2",
+    "A4",
+    "B"
+  ],
+  "acquisitions": {
+    "B": 9,
+    "fixed_camera_N100": 12
+  },
+  "evaluation_rows": 45,
+  "repetitions": 1,
+  "localization": "simulation ground truth",
+  "inference": "RGB-only detector -> predicted crop -> classifier or hold",
+  "policy": "config/vision/policy_seed106.json",
+  "model_manifest": "config/vision/model_manifest.json",
+  "fixed_subsets": "N25 and N50 reuse target IDs/images from the same N100 acquisition",
+  "navigation_timeout_wall_s": 180,
+  "scope_note": "Re-run same procedure and report actual values; simulation path and wall time are not bitwise deterministic."
+}

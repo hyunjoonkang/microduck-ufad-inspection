@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this software and acknowledge the upstream projects listed in THIRD_PARTY_NOTICES.md."
+type: software
+title: "Microduck UFAD Inspection: Mobile Robot Inspection Beneath Data Center Floors"
+authors:
+  - name: "Microduck UFAD project team"
+abstract: >-
+  A simulation proof of concept connecting known-target mission planning,
+  legged robot image acquisition, and RGB-based wall-penetration state
+  assessment beneath raised floors. Includes Bent and Mixed scene generation,
+  fixed and mobile observation procedures, and separate target-identity evaluation.
+keywords:
+  - mobile robotics
+  - facility inspection
+  - raised floor
+  - UFAD
+  - ROS 2
+  - MuJoCo

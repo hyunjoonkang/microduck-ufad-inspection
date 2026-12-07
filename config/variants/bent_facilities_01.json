@@ -1,0 +1,133 @@
+{
+  "scene_id": "I100_bent_04_facilities_01",
+  "source_manifest": "config/irregular_ufad/I100_bent_04_manifest.json",
+  "status": "scene_prototype_not_final_evaluation",
+  "coordinate_frame": "map",
+  "source_issues": [
+    "PRE-76",
+    "PRE-77"
+  ],
+  "tray_width_m": 0.2,
+  "tray_height_m": 0.16,
+  "tray_bottom_thickness_m": 0.03,
+  "tray_side_thickness_m": 0.02,
+  "box_dimensions_m": [
+    0.24,
+    0.26,
+    0.16
+  ],
+  "cable_count_per_branch": 3,
+  "cable_diameter_m": 0.005,
+  "cable_center_pitch_m": 0.015,
+  "cable_friction": [
+    1.0,
+    0.005,
+    0.0001
+  ],
+  "networks": [
+    {
+      "id": "A",
+      "axis": "x",
+      "sign": 1,
+      "inlet": [
+        -0.3,
+        4.2
+      ],
+      "distribution": [
+        3.6,
+        4.2
+      ],
+      "termination": [
+        6.6,
+        4.2
+      ]
+    },
+    {
+      "id": "B",
+      "axis": "y",
+      "sign": 1,
+      "inlet": [
+        7.2,
+        -0.3
+      ],
+      "distribution": [
+        7.2,
+        1.2
+      ],
+      "termination": [
+        7.2,
+        3.0
+      ]
+    },
+    {
+      "id": "C",
+      "axis": "y",
+      "sign": -1,
+      "inlet": [
+        12,
+        15.9
+      ],
+      "distribution": [
+        12,
+        13.2
+      ],
+      "termination": [
+        12,
+        10.2
+      ]
+    }
+  ],
+  "service_box_dimensions_m": [
+    0.42,
+    0.3,
+    0.18
+  ],
+  "service_boxes_xy": [
+    [
+      3.6,
+      5.4
+    ],
+    [
+      8.4,
+      3.6
+    ],
+    [
+      12.6,
+      12.0
+    ],
+    [
+      19.2,
+      10.8
+    ]
+  ],
+  "diffuser_centers_xy": [
+    [
+      1.2,
+      3.6
+    ],
+    [
+      6.6,
+      1.2
+    ],
+    [
+      12.6,
+      14.4
+    ],
+    [
+      19.2,
+      10.2
+    ]
+  ],
+  "diffuser_slot_count": 4,
+  "diffuser_underside_z_m": 0.399,
+  "conduit_back_from_host_m": -0.075,
+  "conduit_front_from_host_m": 0.15,
+  "notes": [
+    "All dimensions are simulation design choices, not claimed field standards.",
+    "Cables are rigid fixed collision capsules. Crossing is not validated.",
+    "Diffuser slots indicate the panel underside and do not simulate airflow.",
+    "The original 100 target identities, labels and nested request lists are preserved.",
+    "Three short branches leave routes around their interior endpoints; none spans the entire facility."
+  ],
+  "placement_rationale": "West lower wing, south wing and north return wing receive three separate short service branches. The south branch is shortened to stop at y=3.0 m, preventing its inflated cable strip from joining the west branch and partitioning the lower wing."
+}

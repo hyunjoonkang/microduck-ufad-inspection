@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "path_base": "repository root unless --root provided",
+  "acquisitions": [
+    {
+      "result": "runs/final/bent_no_cable/A0_N100/result.json",
+      "replay": "runs/final/bent_no_cable/A0_N100/rgb/result.json",
+      "identity": "runs/final/bent_no_cable/A0_N100/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_no_cable_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_no_cable_01_truth.json"
+    },
+    {
+      "result": "runs/final/bent_no_cable/A1_N100/result.json",
+      "replay": "runs/final/bent_no_cable/A1_N100/rgb/result.json",
+      "identity": "runs/final/bent_no_cable/A1_N100/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_no_cable_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_no_cable_01_truth.json"
+    },
+    {
+      "result": "runs/final/bent_no_cable/A2_N100/result.json",
+      "replay": "runs/final/bent_no_cable/A2_N100/rgb/result.json",
+      "identity": "runs/final/bent_no_cable/A2_N100/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_no_cable_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_no_cable_01_truth.json"
+    },
+    {
+      "result": "runs/final/bent_no_cable/A4_N100/result.json",
+      "replay": "runs/final/bent_no_cable/A4_N100/rgb/result.json",
+      "identity": "runs/final/bent_no_cable/A4_N100/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_no_cable_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_no_cable_01_truth.json"
+    },
+    {
+      "result": "runs/final/bent_no_cable/B_N25/result.json",
+      "replay": "runs/final/bent_no_cable/B_N25/rgb/result.json",
+      "identity": "runs/final/bent_no_cable/B_N25/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_no_cable_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_no_cable_01_truth.json"
+    },
+    {
+      "result": "runs/final/bent_no_cable/B_N50/result.json",
+      "replay": "runs/final/bent_no_cable/B_N50/rgb/result.json",
+      "identity": "runs/final/bent_no_cable/B_N50/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_no_cable_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_no_cable_01_truth.json"
+    },
+    {
+      "result": "runs/final/bent_no_cable/B_N100/result.json",
+      "replay": "runs/final/bent_no_cable/B_N100/rgb/result.json",
+      "identity": "runs/final/bent_no_cable/B_N100/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_no_cable_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_no_cable_01_truth.json"
+    },
+    {
+      "result": "runs/final/bent_cable/A0_N100/result.json",
+      "replay": "runs/final/bent_cable/A0_N100/rgb/result.json",
+      "identity": "runs/final/bent_cable/A0_N100/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_01_truth.json"
+    },
+    {
+      "result": "runs/final/bent_cable/A1_N100/result.json",
+      "replay": "runs/final/bent_cable/A1_N100/rgb/result.json",
+      "identity": "runs/final/bent_cable/A1_N100/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_01_truth.json"
+    },
+    {
+      "result": "runs/final/bent_cable/A2_N100/result.json",
+      "replay": "runs/final/bent_cable/A2_N100/rgb/result.json",
+      "identity": "runs/final/bent_cable/A2_N100/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_01_truth.json"
+    },
+    {
+      "result": "runs/final/bent_cable/A4_N100/result.json",
+      "replay": "runs/final/bent_cable/A4_N100/rgb/result.json",
+      "identity": "runs/final/bent_cable/A4_N100/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_01_truth.json"
+    },
+    {
+      "result": "runs/final/bent_cable/B_N25/result.json",
+      "replay": "runs/final/bent_cable/B_N25/rgb/result.json",
+      "identity": "runs/final/bent_cable/B_N25/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_01_truth.json"
+    },
+    {
+      "result": "runs/final/bent_cable/B_N50/result.json",
+      "replay": "runs/final/bent_cable/B_N50/rgb/result.json",
+      "identity": "runs/final/bent_cable/B_N50/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_01_truth.json"
+    },
+    {
+      "result": "runs/final/bent_cable/B_N100/result.json",
+      "replay": "runs/final/bent_cable/B_N100/rgb/result.json",
+      "identity": "runs/final/bent_cable/B_N100/identity.json",
+      "manifest": "config/variants/I100_bent_04_facilities_01_manifest.json",
+      "truth": "config/variants/I100_bent_04_facilities_01_truth.json"
+    },
+    {
+      "result": "runs/final/mixed_cable/A0_N100/result.json",
+      "replay": "runs/final/mixed_cable/A0_N100/rgb/result.json",
+      "identity": "runs/final/mixed_cable/A0_N100/identity.json",
+      "manifest": "config/variants/I100_mixed_05_facilities_01_manifest.json",
+      "truth": "config/variants/I100_mixed_05_facilities_01_truth.json"
+    },
+    {
+      "result": "runs/final/mixed_cable/A1_N100/result.json",
+      "replay": "runs/final/mixed_cable/A1_N100/rgb/result.json",
+      "identity": "runs/final/mixed_cable/A1_N100/identity.json",
+      "manifest": "config/variants/I100_mixed_05_facilities_01_manifest.json",
+      "truth": "config/variants/I100_mixed_05_facilities_01_truth.json"
+    },
+    {
+      "result": "runs/final/mixed_cable/A2_N100/result.json",
+      "replay": "runs/final/mixed_cable/A2_N100/rgb/result.json",
+      "identity": "runs/final/mixed_cable/A2_N100/identity.json",
+      "manifest": "config/variants/I100_mixed_05_facilities_01_manifest.json",
+      "truth": "config/variants/I100_mixed_05_facilities_01_truth.json"
+    },
+    {
+      "result": "runs/final/mixed_cable/A4_N100/result.json",
+      "replay": "runs/final/mixed_cable/A4_N100/rgb/result.json",
+      "identity": "runs/final/mixed_cable/A4_N100/identity.json",
+      "manifest": "config/variants/I100_mixed_05_facilities_01_manifest.json",
+      "truth": "config/variants/I100_mixed_05_facilities_01_truth.json"
+    },
+    {
+      "result": "runs/final/mixed_cable/B_N25/result.json",
+      "replay": "runs/final/mixed_cable/B_N25/rgb/result.json",
+      "identity": "runs/final/mixed_cable/B_N25/identity.json",
+      "manifest": "config/variants/I100_mixed_05_facilities_01_manifest.json",
+      "truth": "config/variants/I100_mixed_05_facilities_01_truth.json"
+    },
+    {
+      "result": "runs/final/mixed_cable/B_N50/result.json",
+      "replay": "runs/final/mixed_cable/B_N50/rgb/result.json",
+      "identity": "runs/final/mixed_cable/B_N50/identity.json",
+      "manifest": "config/variants/I100_mixed_05_facilities_01_manifest.json",
+      "truth": "config/variants/I100_mixed_05_facilities_01_truth.json"
+    },
+    {
+      "result": "runs/final/mixed_cable/B_N100/result.json",
+      "replay": "runs/final/mixed_cable/B_N100/rgb/result.json",
+      "identity": "runs/final/mixed_cable/B_N100/identity.json",
+      "manifest": "config/variants/I100_mixed_05_facilities_01_manifest.json",
+      "truth": "config/variants/I100_mixed_05_facilities_01_truth.json"
+    }
+  ]
+}

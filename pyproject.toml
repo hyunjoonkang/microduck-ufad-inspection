@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "microduck-ufad-inspection"
+version = "0.1.0"
+description = "Reproducible simulated inspection beneath raised floors with Microduck"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "Pillow>=10,<13", "PyYAML>=6,<7", "scipy>=1.11,<2"]
+
+[project.optional-dependencies]
+vision = ["ultralytics==8.4.215"]
+test = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+include = ["extensions*", "evaluation*", "simulation*"]
+namespaces = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "extensions/vision_rgb_v1/test_extension.py"]

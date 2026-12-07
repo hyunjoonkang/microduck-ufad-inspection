@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "seed": 106,
+  "per_target": 2,
+  "negative_stride": 5,
+  "epochs": 5,
+  "batch": 8,
+  "training_seeds": [
+    106,
+    107,
+    108
+  ],
+  "manifests": [
+    "config/variants/I100_bent_04_facilities_01_manifest.json",
+    "config/variants/I100_mixed_05_facilities_01_manifest.json"
+  ],
+  "camera_plans": {
+    "I100_bent_04_facilities_01": "config/cameras/I100_bent_04_facilities_01_camera_plan.json",
+    "I100_mixed_05_facilities_01": "config/cameras/I100_mixed_05_facilities_01_camera_plan.json"
+  },
+  "class_order": [
+    "missing",
+    "sealed"
+  ],
+  "annotation": "offline MuJoCo visible assembly segmentation; independent of inference",
+  "split": "6m physical wall zones; paired states same split; remove cross-partition views and exact RGB duplicates"
+}

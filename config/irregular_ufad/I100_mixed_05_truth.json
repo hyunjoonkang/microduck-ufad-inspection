@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "scene_id": "I100_mixed_05",
+  "truth_seed": 49905,
+  "targets": {
+    "P001": {
+      "state": "sealed"
+    },
+    "P002": {
+      "state": "sealed"
+    },
+    "P003": {
+      "state": "sealed"
+    },
+    "P004": {
+      "state": "sealed"
+    },
+    "P005": {
+      "state": "missing"
+    },
+    "P006": {
+      "state": "sealed"
+    },
+    "P007": {
+      "state": "sealed"
+    },
+    "P008": {
+      "state": "missing"
+    },
+    "P009": {
+      "state": "sealed"
+    },
+    "P010": {
+      "state": "sealed"
+    },
+    "P011": {
+      "state": "missing"
+    },
+    "P012": {
+      "state": "sealed"
+    },
+    "P013": {
+      "state": "sealed"
+    },
+    "P014": {
+      "state": "sealed"
+    },
+    "P015": {
+      "state": "missing"
+    },
+    "P016": {
+      "state": "missing"
+    },
+    "P017": {
+      "state": "missing"
+    },
+    "P018": {
+      "state": "missing"
+    },
+    "P019": {
+      "state": "sealed"
+    },
+    "P020": {
+      "state": "sealed"
+    },
+    "P021": {
+      "state": "sealed"
+    },
+    "P022": {
+      "state": "missing"
+    },
+    "P023": {
+      "state": "sealed"
+    },
+    "P024": {
+      "state": "sealed"
+    },
+    "P025": {
+      "state": "missing"
+    },
+    "P026": {
+      "state": "sealed"
+    },
+    "P027": {
+      "state": "sealed"
+    },
+    "P028": {
+      "state": "sealed"
+    },
+    "P029": {
+      "state": "sealed"
+    },
+    "P030": {
+      "state": "sealed"
+    },
+    "P031": {
+      "state": "sealed"
+    },
+    "P032": {
+      "state": "sealed"
+    },
+    "P033": {
+      "state": "sealed"
+    },
+    "P034": {
+      "state": "sealed"
+    },
+    "P035": {
+      "state": "sealed"
+    },
+    "P036": {
+      "state": "sealed"
+    },
+    "P037": {
+      "state": "sealed"
+    },
+    "P038": {
+      "state": "sealed"
+    },
+    "P039": {
+      "state": "sealed"
+    },
+    "P040": {
+      "state": "missing"
+    },
+    "P041": {
+      "state": "sealed"
+    },
+    "P042": {
+      "state": "missing"
+    },
+    "P043": {
+      "state": "sealed"
+    },
+    "P044": {
+      "state": "sealed"
+    },
+    "P045": {
+      "state": "missing"
+    },
+    "P046": {
+      "state": "sealed"
+    },
+    "P047": {
+      "state": "sealed"
+    },
+    "P048": {
+      "state": "sealed"
+    },
+    "P049": {
+      "state": "missing"
+    },
+    "P050": {
+      "state": "sealed"
+    },
+    "P051": {
+      "state": "sealed"
+    },
+    "P052": {
+      "state": "sealed"
+    },
+    "P053": {
+      "state": "sealed"
+    },
+    "P054": {
+      "state": "sealed"
+    },
+    "P055": {
+      "state": "sealed"
+    },
+    "P056": {
+      "state": "sealed"
+    },
+    "P057": {
+      "state": "sealed"
+    },
+    "P058": {
+      "state": "missing"
+    },
+    "P059": {
+      "state": "sealed"
+    },
+    "P060": {
+      "state": "sealed"
+    },
+    "P061": {
+      "state": "sealed"
+    },
+    "P062": {
+      "state": "sealed"
+    },
+    "P063": {
+      "state": "sealed"
+    },
+    "P064": {
+      "state": "sealed"
+    },
+    "P065": {
+      "state": "sealed"
+    },
+    "P066": {
+      "state": "sealed"
+    },
+    "P067": {
+      "state": "sealed"
+    },
+    "P068": {
+      "state": "sealed"
+    },
+    "P069": {
+      "state": "missing"
+    },
+    "P070": {
+      "state": "missing"
+    },
+    "P071": {
+      "state": "sealed"
+    },
+    "P072": {
+      "state": "sealed"
+    },
+    "P073": {
+      "state": "sealed"
+    },
+    "P074": {
+      "state": "sealed"
+    },
+    "P075": {
+      "state": "sealed"
+    },
+    "P076": {
+      "state": "sealed"
+    },
+    "P077": {
+      "state": "sealed"
+    },
+    "P078": {
+      "state": "sealed"
+    },
+    "P079": {
+      "state": "missing"
+    },
+    "P080": {
+      "state": "sealed"
+    },
+    "P081": {
+      "state": "sealed"
+    },
+    "P082": {
+      "state": "sealed"
+    },
+    "P083": {
+      "state": "missing"
+    },
+    "P084": {
+      "state": "sealed"
+    },
+    "P085": {
+      "state": "sealed"
+    },
+    "P086": {
+      "state": "sealed"
+    },
+    "P087": {
+      "state": "sealed"
+    },
+    "P088": {
+      "state": "sealed"
+    },
+    "P089": {
+      "state": "sealed"
+    },
+    "P090": {
+      "state": "missing"
+    },
+    "P091": {
+      "state": "sealed"
+    },
+    "P092": {
+      "state": "sealed"
+    },
+    "P093": {
+      "state": "sealed"
+    },
+    "P094": {
+      "state": "sealed"
+    },
+    "P095": {
+      "state": "sealed"
+    },
+    "P096": {
+      "state": "sealed"
+    },
+    "P097": {
+      "state": "missing"
+    },
+    "P098": {
+      "state": "sealed"
+    },
+    "P099": {
+      "state": "sealed"
+    },
+    "P100": {
+      "state": "sealed"
+    }
+  }
+}
