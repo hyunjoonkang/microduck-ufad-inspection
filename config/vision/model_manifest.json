@@ -43,5 +43,7 @@
   },
   "policy": "config/vision/policy_seed106.json",
   "policy_sha256": "2c78dad3739ee1c5cfa0288a0704ba4ef60fdbd5ae8e59ccbfe4926847fcb9ea",
-  "asset_status": "release assets required; model bytes are excluded from Git"
+  "asset_status": "frozen weights supplied as the v1.0.0 Release model archive; excluded from Git",
+  "license": "AGPL-3.0-only",
+  "release_url": "https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/tag/v1.0.0"
 }

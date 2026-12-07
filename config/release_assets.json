@@ -1,0 +1,33 @@
+{
+  "tag": "v1.0.0",
+  "assets": [
+    {
+      "name": "ufad-rgb-seed106-models.tar.gz",
+      "url": "https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/download/v1.0.0/ufad-rgb-seed106-models.tar.gz",
+      "sha256": "02c2fbca0784e486507992efb2891d1256dba7363d981d3010810c76f4f3a9d9",
+      "size_bytes": 7851110,
+      "license": "AGPL-3.0-only"
+    },
+    {
+      "name": "microduck-ufad-demo.mp4",
+      "url": "https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/download/v1.0.0/microduck-ufad-demo.mp4",
+      "sha256": "adbc95af34ec0b4c78e64870593d7c8f7bc2b7814e1f374515a2063ff92c1069",
+      "size_bytes": 26421553,
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "name": "MEDIA_LICENSE.txt",
+      "url": "https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/download/v1.0.0/MEDIA_LICENSE.txt",
+      "sha256": "03b94a3efc2c2aa8a423e6db9d31a4431fdd106335e56e38830f52892fff8c90",
+      "size_bytes": 1365,
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "name": "CC-BY-NC-SA-4.0.txt",
+      "url": "https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/download/v1.0.0/CC-BY-NC-SA-4.0.txt",
+      "sha256": "600ca4e25fe11762b75a97e714707fab48bb778374e92d24c6ca068791661c11",
+      "size_bytes": 19018,
+      "license": "CC-BY-NC-SA-4.0"
+    }
+  ]
+}

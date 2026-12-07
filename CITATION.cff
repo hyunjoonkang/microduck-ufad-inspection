@@ -16,3 +16,11 @@ keywords:
   - UFAD
   - ROS 2
   - MuJoCo
+
+version: "1.0.0"
+date-released: "2026-12-07"
+repository-code: "https://github.com/hyunjoonkang/microduck-ufad-inspection"
+url: "https://github.com/hyunjoonkang/microduck-ufad-inspection"
+license:
+  - AGPL-3.0-only
+  - CC-BY-NC-SA-4.0

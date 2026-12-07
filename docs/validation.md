@@ -1,6 +1,6 @@
 # Release validation
 
-This page records checks of the public release candidate, not another experimental result set. Checks were performed on 7 December 2026 on the development Linux host. Generated evidence remains under ignored `runs/` and is not part of the source distribution.
+This page records checks of the public release, not another experimental result set. Checks were performed on 7 December 2026 on the development Linux host. Generated evidence remains under ignored `runs/` and is not part of the source distribution.
 
 | Check | Result | Boundary |
 |---|---|---|
@@ -22,10 +22,10 @@ The first one-target B smoke took 33.742 s mission wall time and 28.7 s simulati
 
 The newly built runtime repeated the B smoke successfully: 1/1 photo, successful return, 31.450 s mission wall time and 28.3 s simulation time. Its source/model configuration was identical; this check did not rerun the complete experimental matrix.
 
-Unit and evaluation tests: **25 passed**, covering full denominators, target identity, rejection of unfinished/incomplete acquisition, source hashes, common A/B policy, dataset split boundaries and image-only inference. Python sources and shell scripts also passed syntax checks.
+Unit and evaluation tests: **28 passed**, covering full denominators, target identity, rejection of unfinished/incomplete acquisition, source hashes, common A/B policy, dataset split boundaries and image-only inference, plus checksum and safe-extraction checks for the model downloader. Python sources and shell scripts also passed syntax checks.
 
 The original development tree was compared with its pre-task baseline: **2,430 files, zero modified files**.
 
 Historical first-run mission times included the previous online classifier's work. The public execution path intentionally separates RGB acquisition from detector/classifier replay. Rerunning it does not reproduce those historical wall times exactly; report acquisition time and analysis time separately. Numerical comparison of camera methods must use the same detector, classifier and frozen policy.
 
-Before public publication, finalize the project-owned code license and model/video asset hosting. Robot assets and the built runtime image have separate upstream terms. The original development source is preserved outside this repository.
+Publication: [v1.0.0](https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/tag/v1.0.0) contains the separately licensed model and video assets. Source/model terms are AGPL-3.0-only; visual media terms are CC BY-NC-SA 4.0. The built runtime image is not redistributed. Original development files remain outside this repository.

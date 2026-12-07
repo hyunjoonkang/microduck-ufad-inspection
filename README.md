@@ -6,11 +6,11 @@
 
 A simulation proof of concept for navigating to wall penetrations, capturing evidence, and assessing visible finishing condition.
 
-[Overview](#overview) · [Installation](docs/installation.md) · [Reproduce](docs/reproduction.md) · [Training](docs/training.md) · [Video](docs/media.md)
+[Overview](#overview) · [Installation](docs/installation.md) · [Reproduce](docs/reproduction.md) · [Training](docs/training.md) · [Video](https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/download/v1.0.0/microduck-ufad-demo.mp4) · [Models](https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/download/v1.0.0/ufad-rgb-seed106-models.tar.gz) · [Release](https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/tag/v1.0.0)
 
-![A data-center cutaway reveals Microduck working beneath the raised floor](docs/assets/preview.png)
+[![A data-center cutaway reveals Microduck working beneath the raised floor](docs/assets/preview.png)](https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/download/v1.0.0/microduck-ufad-demo.mp4)
 
-*120-second project video — [video information and asset availability](docs/media.md)*
+*120-second project video — [download MP4](https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/download/v1.0.0/microduck-ufad-demo.mp4) · [credits and license](docs/media.md)*
 
 </div>
 
@@ -24,7 +24,7 @@ This project studies whether a small mobile robot can obtain useful inspection v
 - **One RGB assessment pipeline:** full image → detected bounding box → crop → `sealed` / `missing`, or `hold` when evidence is insufficient.
 - **Traceable evaluation:** target identity, state, missed captures, mission timing, distance and return status remain separate.
 
-The repository contains source code, final configurations and reproduction procedures. Historical experiment photos, logs and result folders are not part of the source release. Trained weights and the video are separate assets; their hashes and setup are documented. See the [validation record](docs/validation.md) for checks actually completed on this release candidate.
+The repository contains source code, final configurations and reproduction procedures. Historical experiment photos, logs and result folders are not part of the source release. Trained weights and the video are separate assets; their hashes and setup are documented. See the [validation record](docs/validation.md) for checks actually completed for this release.
 
 ## System
 
@@ -43,17 +43,30 @@ Green dots are inspection targets. Black areas are walls/enclosed obstacles, gra
 
 ## Quick start
 
-Use Linux x86-64 with Docker for simulation. Start from the repository root:
+Use Linux x86-64 with Docker for simulation. On Ubuntu, install `python3-venv` if it is missing. Clone the source first:
+
+```bash
+git clone https://github.com/hyunjoonkang/microduck-ufad-inspection.git
+cd microduck-ufad-inspection
+```
+
+Install the tools and build the local images:
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -e '.[test,vision]'
+python -m pip install -e '.[test]'
 bash scripts/build_runtime.sh
 docker build -f docker/Dockerfile.vision -t microduck-ufad:vision .
 ```
 
 The image is built locally from pinned upstream revisions. It downloads the robot and walking policy from their publishers. See [installation](docs/installation.md) for model assets, software versions and resource considerations.
+
+Download the frozen models and verify their SHA-256 hashes:
+
+```bash
+python scripts/download_models.py
+```
 
 Run a headless Bent N25 mission:
 
@@ -117,6 +130,6 @@ This is a simulation feasibility study with a known map and predefined capture g
 
 Built on [Microduck RL](https://github.com/pollen-robotics/microduck_rl), the community [Microduck ROS 2 integration](https://github.com/Arjunros/microduck_ros2), [ROS 2](https://docs.ros.org/en/jazzy/), [Nav2](https://docs.nav2.org/), [MuJoCo](https://github.com/google-deepmind/mujoco), [BAM](https://github.com/Rhoban/bam), [ONNX Runtime](https://github.com/microsoft/onnxruntime), and [Ultralytics](https://github.com/ultralytics/ultralytics).
 
-Code, model weights, robot meshes and rendered media have different license conditions. Review [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). A blanket license for all project assets is not asserted. This is a release candidate pending the project-owned code license decision and publication of separate assets.
+Project-owned code and the fine-tuned YOLO weights are **[AGPL-3.0-only](LICENSE)**. Included Apache-2.0 components retain their notices. Documentation images and the video are **[CC BY-NC-SA 4.0](docs/licenses/CC-BY-NC-SA-4.0.txt)**, with credit to Pollen Robotics for the robot geometry. Robot meshes are downloaded separately for local use. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the file and asset boundaries.
 
 Use [`CITATION.cff`](CITATION.cff) to cite the software, and acknowledge the upstream work used in your experiments.

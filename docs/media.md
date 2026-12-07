@@ -8,12 +8,14 @@ The MP4 is a separate release asset, not a source-code dependency:
 
 | Property | Value |
 |---|---|
-| File | `Microduck_DataCenter_UFAD_120s_EN_20261203.mp4` |
+| File | `microduck-ufad-demo.mp4` |
 | Size | 26,421,553 bytes |
 | SHA-256 | `adbc95af34ec0b4c78e64870593d7c8f7bc2b7814e1f374515a2063ff92c1069` |
 | Duration | 120 seconds |
 
-The public video URL will be added when the release is published. A clone of the source repository does not include the MP4. There is deliberately no placeholder external playback link.
+[Download the 120-second MP4](https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/download/v1.0.0/microduck-ufad-demo.mp4) · [Release page](https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/tag/v1.0.0) · [Media license and credits](https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/download/v1.0.0/MEDIA_LICENSE.txt)
+
+A clone contains the small preview; the MP4 is hosted as a versioned Release asset. The video and documentation PNGs are licensed under CC BY-NC-SA 4.0. The project team added layouts, rack/cooling illustrations, camera framing and explanatory overlays; Pollen Robotics retains authorship of the Microduck geometry.
 
 The cutaway is an explanatory rendering of a data-center raised floor. It shows why the robot operates below occupied equipment space; it is not evidence of a physical data-center deployment.
 

@@ -1,0 +1,25 @@
+Microduck UFAD Inspection
+Copyright 2026 Microduck UFAD project contributors
+
+Project-owned source code and textual documentation are licensed under
+GNU Affero General Public License v3.0 only (AGPL-3.0-only), except for
+separately identified upstream files and visual assets. See LICENSE and
+THIRD_PARTY_NOTICES.md for the scope of each license.
+
+The included simulation integration derives from Arjun's microduck_ros2
+(Apache-2.0) and Pollen Robotics' microduck_rl code (Apache-2.0).
+Original copyright, license, and notice texts are retained in docs/licenses/.
+The modified engine.py and sim_node.py retain Apache-2.0, including our
+modifications; adjacent .license files describe provenance and changes.
+These components are distributed with the AGPL-3.0 project as a whole.
+
+Robot STL meshes are not included. They are fetched from Pollen Robotics
+by the local build and have CC BY-NC-SA 4.0 terms. Rendered documentation
+images and the project video are offered separately under CC BY-NC-SA 4.0.
+
+YOLO26n and YOLO26n-cls are by Ultralytics. Our fine-tuned model assets are
+released under AGPL-3.0-only; training and inference source is provided in
+this repository. The model asset archive includes the license and model card.
+
+Software names and logos identify components used. No endorsement by
+Pollen Robotics, Ultralytics, or other upstream projects is claimed.

@@ -49,7 +49,13 @@ An already built compatible runtime can be selected with `UFAD_SIM_IMAGE`. This 
 
 ## 3. Install and verify the frozen RGB models
 
-The code repository excludes `.pt` model bytes. Obtain the final detector and classifier as separate assets and place them in a directory as `detector.pt` and `classifier.pt`. Until a public asset URL is published, this step requires the project-provided files; training a new model is a separate procedure, not an exact replacement for those weights.
+The code repository excludes `.pt` model bytes. The [v1.0.0 Release](https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/tag/v1.0.0) supplies the frozen detector and classifier under AGPL-3.0-only. Download and install them with archive and per-model checksum verification:
+
+```bash
+python scripts/download_models.py
+```
+
+For an offline download, use `python scripts/download_models.py --bundle /path/to/ufad-rgb-seed106-models.tar.gz`. To install already extracted model files, use:
 
 ```bash
 python scripts/model_assets.py --from-dir /path/to/model-assets
@@ -65,7 +71,7 @@ models/rgb_seed106/classifier.pt
 
 The expected hashes, source checkpoints and training metadata are in [`config/vision/model_manifest.json`](../config/vision/model_manifest.json). The frozen decision policy is [`config/vision/policy_seed106.json`](../config/vision/policy_seed106.json). Models and generated output remain ignored by Git.
 
-The prepared model bundle is `ufad-rgb-seed106-models.tar.gz`, SHA-256 `e315be047cbeb1985878e1b3f4d0efd9c942e9d2a5bb5d6658756fa7f79e1b5c`. If supplied with the release, extract it into a separate directory and pass that directory to `--from-dir`. A public download URL has not yet been assigned in this release candidate.
+The [model bundle](https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/download/v1.0.0/ufad-rgb-seed106-models.tar.gz) includes both weights, the frozen policy, model card, AGPL license, training recipe and dataset metadata. Its SHA-256 is `02c2fbca0784e486507992efb2891d1256dba7363d981d3010810c76f4f3a9d9`. The downloader verifies this archive hash and both individual model hashes.
 
 ## 4. Check the installation
 

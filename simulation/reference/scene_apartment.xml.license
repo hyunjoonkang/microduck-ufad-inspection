@@ -1,0 +1,6 @@
+SPDX-FileCopyrightText: 2026 Arjun
+SPDX-License-Identifier: Apache-2.0
+
+Reference scene from Arjunros/microduck_ros2 at
+c967f5cc6616de1efa507108306164747f05597b; used by procedural scene generation.
+See ../../docs/licenses/microduck_ros2.LICENSE and microduck_ros2.NOTICE.

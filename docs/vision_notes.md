@@ -16,7 +16,7 @@ The final frozen seed-106 thresholds are detector confidence 0.35 and classifier
 - `config/vision/dataset_manifest.json`: metadata/annotations/splits only, no training image bytes.
 - `config/vision/training_recipe.json`: current-scene generation settings.
 
-The fixed model asset Release URLs must be populated by the repository maintainer before download-based reproduction is complete. Do not substitute old ROI classifier weights. The original model files have been staged locally only for verification; they are not part of the Git source payload.
+The [v1.0.0 model bundle](https://github.com/hyunjoonkang/microduck-ufad-inspection/releases/download/v1.0.0/ufad-rgb-seed106-models.tar.gz) contains the fixed detector/classifier. Run `python scripts/download_models.py` to download and verify it. Models are Release assets rather than Git source files; do not substitute old ROI classifier weights.
 
 ## Replay, identity audit, and table
 

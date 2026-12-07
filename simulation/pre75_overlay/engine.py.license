@@ -1,0 +1,10 @@
+SPDX-FileCopyrightText: 2026 Arjun
+SPDX-FileCopyrightText: Pollen Robotics
+SPDX-FileCopyrightText: 2026 Microduck UFAD project contributors
+SPDX-License-Identifier: Apache-2.0
+
+Derived from Arjunros/microduck_ros2, with Pollen microduck_rl actuator and
+observation conventions. UFAD modifications made November-December 2026:
+scene selection, ground-truth pose/capture support, simulator state and
+inspection-specific visualization. This sidecar preserves the frozen Python
+source bytes used by runtime integrity checks. See ../../docs/licenses/.
